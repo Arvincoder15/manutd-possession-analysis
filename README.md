@@ -26,6 +26,7 @@ The project includes a complete CSV processing pipeline, data cleaning, merging 
 
 ## 📁 Project Structure
 
+'''
 manutd-possession-analysis/
 │
 ├── data/
@@ -42,6 +43,8 @@ manutd-possession-analysis/
 ├── env/                     # Virtual environment (ignored)
 │
 └── README.md
+
+'''
 ---
 
 ## 📈 Key Visuals Included
