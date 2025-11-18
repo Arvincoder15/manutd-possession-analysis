@@ -29,21 +29,19 @@ The project includes a complete CSV processing pipeline, data cleaning, merging 
 manutd-possession-analysis/
 │
 ├── data/
-│ ├── raw/ # Original imported CSVs (not committed)
-│ └── processed/ # Cleaned combined dataset (output)
+│   ├── raw/                 # Original imported CSVs (not committed)
+│   └── processed/           # Cleaned combined dataset (output)
 │
-├── figures/ # Auto-generated plots (ignored)
+├── figures/                 # Auto-generated plots (ignored)
 │
 ├── src/
-│ ├── build_from_csvs.py # Loads + merges all seasons
-│ ├── make_visuals.py # Creates visualizations
-│ └── utils.py # Helper functions (optional)
+│   ├── build_from_csvs.py   # Loads + merges all seasons
+│   ├── make_visuals.py      # Creates visualizations
+│   └── utils.py             # Helper functions (optional)
 │
-├── env/ # Virtual environment (ignored)
+├── env/                     # Virtual environment (ignored)
 │
 └── README.md
-
-
 ---
 
 ## 📈 Key Visuals Included
